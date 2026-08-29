@@ -1,0 +1,6 @@
+{
+  "name": "Port Store Digital Hub",
+  "description": "Live 3-camera coastal stream network, digital weekly specials engine, micro-node monitoring, and Fluid Motion TV local media portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
